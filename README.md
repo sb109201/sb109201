@@ -54,6 +54,9 @@ System Design · Microservices · AI Integration · LLMs · RAG
 
 - [NightShift AI Agent – SonarQube](https://github.com/sb109201/NIGHTSHIFT_AI_AGENT_SONARQUBE)
 - [My Portfolio](https://updated-portfolio-9zwe.onrender.com/)
+- [INSURARM](https://github.com/sb109201/INSURARM)
+- [FLOWQ](https://github.com/sb109201/FlowQ)
+- [Finance-Management-System](https://github.com/sb109201/Finance-Management-System)
 
 ---
 
